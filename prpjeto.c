@@ -21,8 +21,7 @@ int main () {
   scanf ("%s", estado);
 
   //coleta de dados da segunda carta
-  printf ("segunda carta\n");
-
+  printf ("\nsegunda carta\n");
   printf ("cidade:\n");
   scanf ("%s", cidade2);
 
@@ -33,8 +32,8 @@ int main () {
   scanf ("%s", estado2);
 
   //resuldado das cartas
-  printf ("==suas cartas cadastrasdas são:===\n");
-  printf("=primeira carta=\n");
+  printf ("==suas cartas cadastrasdas são:==\n");
+  printf("\n=primeira carta=\n");
   printf ("cidade:%s\n", cidade);
   printf ("codigo:%s\n", codigo);
   printf ("estado:%s\n", estado);
